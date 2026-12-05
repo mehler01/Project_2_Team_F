@@ -8,4 +8,4 @@ This prompted an obstacle for us, as the baseline algorithm quickly reached this
 
 ![Benchmark Plot](assets/benchmark_plot.png)
 
-We predicted the baseline algorithm would perform at $\mathbb{O}(2^{n-1}) runtime, and the memoized approach would perform at $\mathbb{O}(n^2)$ runtime. Our reasoning for these predictions can be found in `planning.md`.
+We predicted the baseline algorithm would perform at $\mathbb{O}(2^{n-1})$ runtime, and the memoized approach would perform at $\mathbb{O}(n^2)$ runtime. Our reasoning for these predictions can be found in `planning.md`.
