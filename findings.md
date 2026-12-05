@@ -7,3 +7,5 @@ We ran a series of tests to analyze the performance of our baseline algorithm an
 This prompted an obstacle for us, as the baseline algorithm quickly reached this threshold. Forcing the baseline algorithm to continue to run would have been inefficient, as the runtime for testing a list of 50 characters would reach several tens of minutes for multiple trials. In reality, this would also be highly inefficient for an actual implementable algorithm. To combat the issue with having a limited sample size, we increased the repeated number of trials we tested from 3 to 10. While this increased the runtime of our testing, we believe it still took less time than asking the baseline algorithm to solve the problem for larger input sizes. 
 
 ![Benchmark Plot](assets/benchmark_plot.png)
+
+We predicted the baseline algorithm would perform at $\mathbb{O}(2^{n-1}) runtime, and the memoized approach would perform at $\mathbb{O}(n^2)$ runtime. Our reasoning for these predictions can be found in `planning.md`.
